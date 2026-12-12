@@ -25,11 +25,20 @@
 (array_type) @type
 (anonymous_struct_type) @type
 (anonymous_union_type) @type
+(contract_qualified_type) @type
+(atomic_type) @type
+(volatile_type) @type
+(shared_type) @type
+(thread_type) @type
 
 (type_parameter
   name: (type_placeholder) @type)
 
 (attribute_declaration) @attribute
+
+(requires_keyword) @keyword
+(ensures_keyword) @keyword
+(nil) @constant.builtin
 
 (field_identifier) @property
 (selector_expression
@@ -58,9 +67,12 @@
  "for"
  "$for"
  "go"
+ "spawn"
  "goto"
  "if"
  "$if"
+ "$match"
+ "$else"
  "import"
  "in"
  "!in"
